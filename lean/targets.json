@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b11ba381d2818adae3114bb03db41863edd7cccb139d3c6a312ad436ee15aa69",
-      "source": {
-        "revision": "cf25d4f067e7e8ab2b475bf1b0438992ed2e212e",
-        "path": "README.md",
-        "sha256": "047c2312a804e1216ace7969fe78d04d5c2aba0deb1e38cd7b3d8bca955b95c6",
-        "authors": [
-          "Alper Ferudun"
-        ],
-        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, triangle and congruence on lines four and five, prime conjecture on line eleven.",
-        "prior_credit": "Alper Ferudun posed the conjecture and reported computations through thirty-one. Michael Beeson treated triangular tiles. The paper curated by Paata Ivanisvili certifies the cell cases at seven and eleven even without connectivity."
-      },
       "reading": {
         "en": {
           "statement": "Let $p>3$ be a prime. In the unit triangular grid, take an equilateral triangle of side $p$. Its $p^2$ unit triangles are the cells. A piece consists of $p$ cells, connected by paths of cells sharing full edges. Two pieces are congruent if a symmetry of the infinite grid takes one to the other. Translations, rotations and reflections are allowed.\n\nIs it true that for every such $p$ there is no partition of all the cells into $p$ pairwise congruent pieces?",
@@ -35,7 +23,43 @@
           "title": "素数边长的正三角形能否铺成同样多块全等的多连三角形？",
           "value": "这个问题考察把三角形拼块放宽到三角格上的连通形状后，能否仍然排除大于三的素数块数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The case of three is excluded. There is no upper limit.",
+        "correspondence": {
+          "conclusion": "Forbidding every such partition says exactly that the number of classes is zero. The finite range in the source is evidence only. Three is excluded and five is the first allowed prime.",
+          "correspondence": "The three coordinates are the barycentric coordinates of a cell centre in the large triangle multiplied by three times its side length. Positive triples with common residue one or two encode the two cell orientations. Neighbouring centres differ by a permutation of a vector with components one, one and negative two, or its negative. This is precisely squared length six in these coordinates. Every nonempty proper subset of a piece must have an adjacent cell across the cut. A common sign and one permutation yield the twelve linear grid symmetries. The added triple is divisible by three coordinatewise. Since the nonempty image also has coordinate sum three times the side, this permits exactly the translations of the lattice in its affine plane. Finite sets of pieces omit labels, and the two final conditions require coverage and disjointness. Forbidding every such partition says exactly that the number of classes is zero. The finite range in the source is evidence only. Three is excluded and five is the first allowed prime.",
+          "definitions": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+          "hypotheses": "Every prime greater than three.",
+          "reviewer": "site-review-eYIjhygi7PdMhCTcF3q-NxHVWTVyP9BdJaWUjOROjqA",
+          "scope": "The case of three is excluded. There is no upper limit.",
+          "source_statement": "Let $p>3$ be a prime. In the unit triangular grid, take an equilateral triangle of side $p$. Its $p^2$ unit triangles are the cells. A piece consists of $p$ cells, connected by paths of cells sharing full edges. Two pieces are congruent if a symmetry of the infinite grid takes one to the other. Translations, rotations and reflections are allowed.\n\nIs it true that for every such $p$ there is no partition of all the cells into $p$ pairwise congruent pieces?"
+        },
+        "dependencies": "Finite sets of cells, permutations of three coordinates, integer arithmetic and symmetries of the triangular grid.",
+        "domains": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+        "evidence": {
+          "audit_sha256": "c99fe8457103388cf79b4a340d0185839c2d9c93fdff94678df043cc76c7f0aa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2394b8a045a0be5a98a3e2149c86d1878a2559426d4aa1ac650bd26067406647"
+        },
+        "nonvacuity": "Five meets both hypotheses. The excluded side three has a pinwheel tiling.",
+        "preparer": "site-publication-cf25d4f067e7e8ab2b475bf1b0438992ed2e212e",
+        "reviewer": "site-review-eYIjhygi7PdMhCTcF3q-NxHVWTVyP9BdJaWUjOROjqA",
+        "source_sha256": "047c2312a804e1216ace7969fe78d04d5c2aba0deb1e38cd7b3d8bca955b95c6",
+        "target_digest": "b11ba381d2818adae3114bb03db41863edd7cccb139d3c6a312ad436ee15aa69"
+      },
+      "source": {
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, triangle and congruence on lines four and five, prime conjecture on line eleven.",
+        "path": "README.md",
+        "prior_credit": "Alper Ferudun posed the conjecture and reported computations through thirty-one. Michael Beeson treated triangular tiles. The paper curated by Paata Ivanisvili certifies the cell cases at seven and eleven even without connectivity.",
+        "revision": "cf25d4f067e7e8ab2b475bf1b0438992ed2e212e",
+        "sha256": "047c2312a804e1216ace7969fe78d04d5c2aba0deb1e38cd7b3d8bca955b95c6"
+      },
+      "state": "ready",
+      "target_digest": "b11ba381d2818adae3114bb03db41863edd7cccb139d3c6a312ad436ee15aa69"
     }
   }
 }

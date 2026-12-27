@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Side one permits just the triple of ones and has no downward cell at the boundary.",
+      "clause": "board",
+      "conclusion": "The board predicate includes exactly the two types of unit triangular cells contained in the board.",
+      "definitions": "A centroid has three positive components with common residue one or two in units of one third.",
+      "dependencies": "The common residue and positivity imply the usual nonnegative integer indices for each orientation.",
+      "hypotheses": "The coordinate sum equals three times the side length and confines the centre to the board plane.",
+      "nonvacuity": "For side three the residues give six up cells and three down cells, matching the unit grid.",
+      "quantifiers": "The coordinates range over three integer barycentric numerators for each positive board side.",
+      "scope_and_credit": "This model represents the triangular board in Ferudun's definition on lines four and five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The condition holds for a singleton without a proper nonempty subset and excludes an empty piece.",
+      "clause": "connected",
+      "conclusion": "A crossing edge for each nontrivial cut is equivalent to connectivity by paths across full edges.",
+      "definitions": "The graph joins centres whose differences are a permutation of one, one and negative two or its negative.",
+      "dependencies": "On the centroid plane, squared distance six forces the elementary difference vector and hence shared edges.",
+      "hypotheses": "The piece has the required positive cardinality and all its points belong to the board through coverage.",
+      "nonvacuity": "The three-cell trapezoid in the side-three example has the required connected adjacency graph.",
+      "quantifiers": "Every piece in a tiling must satisfy the connectivity condition for every nonempty proper subset of its cells.",
+      "scope_and_credit": "The definition uses Ferudun's polyiamonds and does not impose convexity or prohibit holes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity covers equal pieces, and the negative common sign interchanges the two residues.",
+      "clause": "congruent",
+      "conclusion": "The same image map carries the entire first set of cells onto the second set, allowing reflection.",
+      "definitions": "A coordinate permutation and common sign give the twelve linear symmetries of the triangular lattice.",
+      "dependencies": "The plane sums force the additive vector to be an allowed affine translation after accounting for sign.",
+      "hypotheses": "The translation components are multiples of three and the nonempty image must lie in the same board plane.",
+      "nonvacuity": "The two pinwheel tilings use copies of a trapezoid related by genuine lattice symmetries.",
+      "quantifiers": "The condition compares each ordered pair of pieces and supplies a single isometry for that pair.",
+      "scope_and_credit": "The model follows the grid symmetries explicitly allowed in Ferudun's line five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one-cell board gives one piece and every assigned family uses positive board side.",
+      "clause": "count",
+      "conclusion": "This fixes the exact sizes of the partition and rules out partitions into an arbitrary number of pieces.",
+      "definitions": "An unordered finite set counts each geometrical piece once, avoiding arbitrary piece labels.",
+      "dependencies": "The total cell count and disjointness are compatible with this count and individual size.",
+      "hypotheses": "There are as many pieces as the board side and each piece contains that same number of cells.",
+      "nonvacuity": "Three trapezoids of three cells cover the nine cells at side three as in the original example.",
+      "quantifiers": "A finite set of pieces is supplied for each candidate tiling at a fixed natural board side.",
+      "scope_and_credit": "Ferudun states both the number of pieces and their forced size on lines four and five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At side one this requires the single centroid to occur and prevents any extra integer triples.",
+      "clause": "cover",
+      "conclusion": "Both directions enforce exact equality of the board cells and the union of the pieces.",
+      "definitions": "The right side asserts membership of a point in the union of the finite set of pieces.",
+      "dependencies": "The board characterization determines the left side and the separate condition on gaps gives disjointness.",
+      "hypotheses": "No additional premise restricts the universal quantifier to points already known to lie in the board.",
+      "nonvacuity": "The explicit side-four subdivision uses all sixteen cells of the triangular grid.",
+      "quantifiers": "The biconditional ranges over every integer triple in the centroid representation.",
+      "scope_and_credit": "This is the full coverage implicit in Ferudun's phrase about tiling the entire equilateral triangle.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal pieces satisfy the condition and are represented only once in the finite set.",
+      "clause": "disjoint",
+      "conclusion": "Any shared cell forces equality of the two pieces, so different pieces have no common cell.",
+      "definitions": "Two different unit cells may share an edge, while duplicate centroid membership means overlap of cells.",
+      "dependencies": "Coverage supplies the complementary half of the partition condition by eliminating gaps and stray cells.",
+      "hypotheses": "The premise asks whether one unique cell belongs to both pieces in the partition.",
+      "nonvacuity": "The side-three pinwheels each use nine cells exactly once in three separate connected pieces.",
+      "quantifiers": "The condition is checked for every pair of pieces in the tiling and every cell of the first.",
+      "scope_and_credit": "This encodes the partition implicit in Ferudun's tiling definition and allows ordinary edge contacts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Side five is the first allowed prime, while the valid two pinwheels at side three are outside the scope.",
+      "clause": "primes",
+      "conclusion": "At every admitted prime side the conclusion forbids all complete partitions into the congruent connected pieces.",
+      "definitions": "The prime predicate is applied to the board side, which also gives the number and size of pieces.",
+      "dependencies": "The side parameter feeds into the same geometric tiling predicate as the table, without adding triangle-shaped tiles.",
+      "hypotheses": "The strict inequality excludes the side-three example and the trivial smaller primes from this conjecture.",
+      "nonvacuity": "The finite tests at seven and eleven demonstrate meaningful instances within the stated hypothesis.",
+      "quantifiers": "The conjecture quantifies universally over all natural primes larger than three, with no computational cutoff.",
+      "scope_and_credit": "Ferudun posed the conjecture in revision forty-four and retains it in line eleven of revision fifty-five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The nonempty orbit at side three gives a check on why the strict cutoff matters.",
+      "clause": "empty",
+      "conclusion": "There are no fixed-board tilings exactly when the corresponding set of symmetry classes is empty.",
+      "definitions": "The candidate set would have to satisfy completeness, disjointness, connectivity, size and grid congruence together.",
+      "dependencies": "Triangular-tile nonprimality alone leaves arbitrary nonconvex polyiamonds unresolved.",
+      "hypotheses": "Prime side above three is the only extra premise beyond the source tiling definition.",
+      "nonvacuity": "At sides seven and eleven later whole-cell impossibility results also apply without requiring connected pieces.",
+      "quantifiers": "The negative existential excludes every finite set of pieces at each qualifying prime side.",
+      "scope_and_credit": "Ferudun states the zero count as a conjecture and separates it from Beeson's narrower theorem on line eleven.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2394b8a045a0be5a98a3e2149c86d1878a2559426d4aa1ac650bd26067406647",
+  "repository": "lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings",
+  "reviewer_operation": "site-review-eYIjhygi7PdMhCTcF3q-NxHVWTVyP9BdJaWUjOROjqA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared lines four, five and eleven with both language versions, the exact Lean fragments and revision forty-four in the source history. The clauses cover the strict prime domain and all conditions on the board and its possible partitions. The conclusion excludes every candidate partition. The newer sources handle particular grid sides or triangular pieces only.",
+  "source_digest": "047c2312a804e1216ace7969fe78d04d5c2aba0deb1e38cd7b3d8bca955b95c6",
+  "target_id": "proposition"
+}
