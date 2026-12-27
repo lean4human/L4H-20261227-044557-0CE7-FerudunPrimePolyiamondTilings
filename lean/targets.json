@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b11ba381d2818adae3114bb03db41863edd7cccb139d3c6a312ad436ee15aa69",
+      "source": {
+        "revision": "cf25d4f067e7e8ab2b475bf1b0438992ed2e212e",
+        "path": "README.md",
+        "sha256": "047c2312a804e1216ace7969fe78d04d5c2aba0deb1e38cd7b3d8bca955b95c6",
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, triangle and congruence on lines four and five, prime conjecture on line eleven.",
+        "prior_credit": "Alper Ferudun posed the conjecture and reported computations through thirty-one. Michael Beeson treated triangular tiles. The paper curated by Paata Ivanisvili certifies the cell cases at seven and eleven even without connectivity."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $p>3$ be a prime. In the unit triangular grid, take an equilateral triangle of side $p$. Its $p^2$ unit triangles are the cells. A piece consists of $p$ cells, connected by paths of cells sharing full edges. Two pieces are congruent if a symmetry of the infinite grid takes one to the other. Translations, rotations and reflections are allowed.\n\nIs it true that for every such $p$ there is no partition of all the cells into $p$ pairwise congruent pieces?",
+          "title": "Can a triangle of prime side length be tiled by that many congruent polyiamonds?",
+          "value": "A resolution would decide whether the exclusion for prime counts persists when triangular tiles are replaced by connected shapes on the triangular grid."
+        },
+        "zh": {
+          "statement": "设 $p>3$ 为素数。在单位三角格上取边长为 $p$ 的正三角形，它由 $p^2$ 个单位三角形组成。每块由 $p$ 个单位三角形组成，块内任意两格都能通过逐次共用整条边的格子相连。若能通过保持整个三角格的平移、旋转、反射或其复合把一块移到另一块上，就称两块全等。\n\n对每个这样的 $p$，是否都无法把所有格子恰好分成 $p$ 块两两全等的拼块？",
+          "title": "素数边长的正三角形能否铺成同样多块全等的多连三角形？",
+          "value": "这个问题考察把三角形拼块放宽到三角格上的连通形状后，能否仍然排除大于三的素数块数。"
+        }
+      }
+    }
+  }
 }
